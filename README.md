@@ -22,6 +22,9 @@ Good question! You can install in two ways:
 3. **Clone** this repository: `git clone https://github.com/Deathspike/ComfyUI-NegPipPromptMerge`
 4. Restart ComfyUI.
 
+> [!WARNING]
+> You **must** place the [NegPip](https://github.com/pamparamm/ComfyUI-ppm) node before _NegPipPromptMerge_ in your workflow. Without NegPip, negative weights will not be applied.
+
 ## 🌐 Community
 
 If you enjoy _NegPipPromptMerge_, check out more of my work:
