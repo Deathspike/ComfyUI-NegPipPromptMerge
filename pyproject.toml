@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-negpippromptmerge"
+description = "A CLIP prompt compiler that folds negative prompts into positive prompts with negative weights for guidance-distilled models using NegPip."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies  = []
+
+[project.urls]
+Repository = "https://github.com/Deathspike/ComfyUI-NegPipPromptMerge"
+
+[tool.comfy]
+PublisherId = "deathspike"
+DisplayName = "ComfyUI-NegPipPromptMerge"
+Icon = ""
